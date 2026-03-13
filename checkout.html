@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Shop — Checkout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">Mini Shop</a></h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="product.html">Products</a>
+        <a href="checkout.html" class="cta">Checkout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container checkout">
+    <h2>Checkout</h2>
+
+    <div class="checkout-grid">
+      <section class="form-card">
+        <h3>Shipping & Payment</h3>
+        <form action="#" method="post">
+          <label>Full name
+            <input type="text" name="fullname" placeholder="Your name" required>
+          </label>
+          <label>Address
+            <input type="text" name="address" placeholder="House, street, city" required>
+          </label>
+          <label>City
+            <input type="text" name="city" placeholder="City" required>
+          </label>
+          <label>Postal code
+            <input type="text" name="postal" placeholder="PIN/ZIP" required>
+          </label>
+          <label>Card number
+            <input type="text" name="card" placeholder="xxxx-xxxx-xxxx-xxxx" required>
+          </label>
+          <div class="form-row">
+            <label>Expiry
+              <input type="text" name="expiry" placeholder="MM/YY" required>
+            </label>
+            <label>CVV
+              <input type="text" name="cvv" placeholder="123" required>
+            </label>
+          </div>
+          <button class="btn block" type="submit">Place Order</button>
+        </form>
+      </section>
+
+      <aside class="order-summary">
+        <h3>Order Summary</h3>
+        <ul>
+          <li>Phone Model A <span class="muted">x1</span> <strong>₹19,999</strong></li>
+          <li>Wireless Headset <span class="muted">x1</span> <strong>₹3,499</strong></li>
+        </ul>
+        <p class="total">Total: <strong>₹23,498</strong></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Mini Shop</p>
+    </div>
+  </footer>
+</body>
+</html>
